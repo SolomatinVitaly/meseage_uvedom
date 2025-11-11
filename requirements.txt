@@ -1,0 +1,5 @@
+aiohttp>=3.8
+aiosqlite>=0.18
+aiosmtplib>=1.1
+python-dotenv>=1.0
+
