@@ -8,6 +8,7 @@ DB_PATH = os.getenv("DB_PATH", "notifications.db")
 MAX_PROVIDER_RETRIES = int(os.getenv("MAX_PROVIDER_RETRIES", "3"))
 PROVIDER_RETRY_BACKOFF_SECONDS = float(os.getenv("PROVIDER_RETRY_BACKOFF_SECONDS", "1.0"))
 
+
 # Email (SMTP)
 SMTP_HOST = os.getenv("SMTP_HOST", "smtp.example.com")
 SMTP_PORT = int(os.getenv("SMTP_PORT", "587"))
